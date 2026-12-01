@@ -1,6 +1,6 @@
 # Binomial theorem
 
-(x + y)ⁿ = Σₖ C(n,k) xⁿ⁻ᵏ yᵏ.
+(x + y)ⁿ = Σₖ C(n,k) xⁿ⁻ᵏ yᵏ, for x, y in any commutative ring and every natural number n, with k running from 0 to n.
 
 **Source:** Wikipedia, "Binomial theorem"; Freek Wiedijk, *Formalizing 100 Theorems*, item 44.
 **Status:** verified, Tier 1. This one is calibration: Mathlib already has the result, and we re-proved it to test the pipeline.
